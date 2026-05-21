@@ -1,0 +1,5 @@
+members=20
+pieces=1000
+delay_min=0
+delay_max=0
+wins=5
